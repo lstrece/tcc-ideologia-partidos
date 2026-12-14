@@ -200,4 +200,7 @@ Opinião Pública, v. 31, e31120, 2025. DOI: https://doi.org/10.1590/1807-019120
 
 ## Licença
 
-Defina antes de publicar (sugestão: MIT para o código e CC BY 4.0 para os dados tratados e os resultados). Os documentos partidários são documentos públicos dos partidos, registrados no TSE ou publicados em seus sites.
+- **Código** (`src/` e scripts de `corpus/`): MIT, no arquivo [`LICENSE`](LICENSE).
+- **Dados tratados e resultados**: CC BY 4.0, no arquivo [`LICENSE-DADOS.md`](LICENSE-DADOS.md). Os rótulos derivam do *survey* de Bolognesi, Ribeiro e Codato; cite também a fonte original.
+
+Os documentos partidários são documentos públicos dos partidos, registrados no TSE ou publicados em seus sites, e aparecem aqui só na versão mascarada.
