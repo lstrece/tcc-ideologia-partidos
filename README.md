@@ -32,7 +32,6 @@ Este repositório contém só a versão usada no artigo:
 │   └── figuras_artigo.py              Figuras 2 a 8 do artigo
 ├── resultados/                saídas da rodada principal, como usadas no artigo
 ├── resultados_normalizado/    saídas da rodada normalizada
-├── figuras/                   Figuras 1 a 8 do artigo (PNG 300 dpi e SVG)
 └── corpus/                    como o corpus foi montado
     ├── catalogo_documentos.csv        documentos 2018–2022: partido, rodada, tipo, data, URL
     ├── montar_catalogo.py             gera o catálogo (regras de atribuição às rodadas)
@@ -127,7 +126,7 @@ python src/figuras_artigo.py            # lê resultados/ e resultados_normaliza
 python src/figuras_artigo.py saida/     # ou em outra pasta
 ```
 
-A Figura 1 (fluxograma da metodologia) foi desenhada à parte e está só em `figuras/`.
+As figuras não são versionadas: o script as recria em `figuras/` (PNG 300 dpi e SVG). A Figura 1 (fluxograma da metodologia) foi desenhada à parte e está só no artigo.
 
 ## B. Refazer o corpus (opcional)
 
