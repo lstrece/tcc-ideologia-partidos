@@ -1,0 +1,9 @@
+estimativa,n_partidos,spearman,p_valor
+TF-IDF + Ridge,10,0.358,0.31
+TF-IDF + SVR,10,0.358,0.31
+BERTimbau + Ridge,10,-0.103,0.777
+E5 + Ridge,10,0.345,0.328
+Ensemble: média simples,10,0.382,0.276
+Ensemble: média ponderada,10,0.345,0.328
+Ensemble: stacking,10,0.345,0.328
+media_especialistas_2022,8,0.929,0.000863

@@ -1,0 +1,19 @@
+# Saídas geradas ao rodar (os resultados oficiais estão em resultados/)
+out/
+out_normalizado/
+dados_normalizado/
+camara/
+
+# Microdados do survey (não redistribuídos; baixar no Dataverse)
+df_experts.csv
+
+# Gerados pela coleta (PDFs, OCR e textos sem máscara)
+corpus/dados_tcc/
+
+# Python / R
+__pycache__/
+*.pyc
+.venv/
+venv/
+.Rhistory
+.RData

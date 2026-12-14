@@ -1,0 +1,537 @@
+# Uma pessoa por linha. Linhas com # sao ignoradas.
+# A busca ignora acentos e maiusculas/minusculas, aceita espacos ausentes ou duplicados
+# e tolera 1 caractere errado de OCR em palavras com 6 letras ou mais.
+# Regra: mascarar toda pessoa real que nao seja referencia ideologica ou historica
+# (liderancas, fundadores, patronos, ex-presidentes da Republica desde 1930, signatarios,
+# membros de convencao e funcionarios de cartorio). As referencias mantidas de proposito
+# estao em nomes_manter.txt.
+
+# --- Liderancas nacionais e candidatos (lista original) ---
+Luiz Inácio Lula da Silva
+Lula
+Jair Messias Bolsonaro
+Jair Bolsonaro
+Bolsonaro
+Fernando Haddad
+Haddad
+Gleisi Hoffmann
+Ciro Gomes
+Carlos Lupi
+Leonel Brizola
+Brizola
+Getúlio Vargas
+Getúlio
+Vargas
+Guilherme Castro Boulos
+Guilherme Boulos
+Boulos
+Juliano Medeiros
+Geraldo José Rodrigues Alckmin Filho
+Geraldo Alckmin
+Alckmin
+Carlos Siqueira
+Luciana Barbosa de Oliveira Santos
+Luciana Santos
+Manuela D'Ávila
+Baleia Rossi
+Romero Jucá
+Ulysses Guimarães
+Ulysses
+Michel Temer
+Temer
+Bruno Araújo
+João Agripino da Costa Doria Junior
+João Doria
+Doria
+Gilberto Kassab
+Kassab
+Marcos Pereira
+Ciro Nogueira
+Luciano Bivar
+Antonio Carlos Magalhães Neto
+Magalhães Neto
+ACM Neto
+Valdemar Costa Neto
+Roberto João Pereira Freire
+Roberto Freire
+Paulinho da Força
+Renata Abreu
+João Dionisio Filgueira Barreto Amoêdo
+João Amoêdo
+Amoêdo
+Eduardo Ribeiro
+Marina Silva
+José Luiz Penna
+Levy Fidelix
+José Maria Eymael
+Eymael
+Rui Costa Pimenta
+Zé Maria
+Sofia Manzano
+Leonardo Péricles Vieira Roque
+Leonardo Péricles
+Léo Péricles
+Péricles
+Soraya Thronicke
+Simone Tebet
+Cabo Daciolo
+Henrique Meirelles
+Álvaro Dias
+Dilma Rousseff
+Dilma
+
+# --- Fundadores, patronos e nomes de fundacoes partidarias ---
+Teotônio Vilela
+Teotônio
+Pedroso Horta
+Mário Covas
+Mario Covas Neto
+Covas
+José Serra
+Tasso Jereissati
+Aécio Neves
+Aécio
+Beto Richa
+Marconi Perillo
+Perillo
+Arthur Virgílio do Carmo Ribeiro Neto
+Arthur Virgílio Neto
+Fernando Henrique Cardoso
+Fernando Henrique
+FHC
+Itamar Franco
+Itamar
+Sarney
+Collor
+Maluf
+Juscelino Kubitschek
+Juscelino
+Kubitschek
+Jânio Quadros
+Jânio
+João Goulart
+Jango
+Alberto Pasqualini
+Pasqualini
+Darcy Ribeiro
+Astrojildo Pereira
+Astrojildo
+Perseu Abramo
+Lauro Campos
+Marielle Franco
+Maurício Grabois
+Grabois
+João Amazonas
+Renato Rabelo
+José Renato Rabelo
+Haroldo Lima
+Renildo Calheiros
+Dinarco Reis
+Milton Campos
+João Mangabeira
+Mangabeira
+Miguel Arraes
+Eduardo Campos
+Herbert Daniel
+Álvaro Valle
+José Luiz Sundermann
+Rosa Sundermann
+Sundermann
+Manoel Lisboa
+Daniel Sampaio Tourinho
+Maria da Conceição Sampaio Tourinho
+Tourinho
+Jorge Mautner
+Anita Garibaldi
+Paulo Guedes
+Guedes
+Sérgio Reis
+Paulo Machado Guimarães
+José Luís Nunes
+Joaquim Mauro da Silva
+Virgínia Fernandes Reis Andrade
+Kenia Virgínia Fernandes Reis Andrade
+Ramilo Simões Corrêa
+Carlos Roberto Mara
+Gustavo Simões
+Carla Rodrigues
+Marilda de Paula Silveira
+Juliano Mendes Medeiros
+Prandino Alves
+Lise Reis
+Richard Silva
+Railídia Carvalho
+Arthur Di Andrade Camargo
+Andrade Camargo
+
+# --- Funcionarios do cartorio de registro de Brasilia (aparecem em varios partidos) ---
+Marcelo Caetano Ribas
+Caetano Ribas
+Rosimar Alves de Jesus
+Francineide Gomes de Jesus
+Edlene Nisuel Pereira Santos Almeida
+Nisuel Pereira Santos
+Jesse Pereira Alves
+Antonio L. Oliveira
+Figueiredo Ribas
+
+# --- Signatarios e membros de convencao (extraidos por NER e revisados) ---
+Ademar Luiz Traiano
+Ademir Cleto de Oliveira
+Adi Adnan Demachki
+Adolfo Viana de Castro Neto
+Alberto Goidman
+Alexis Ferreira de Freitas
+Aline Pereira Cardoso de Sa Barabinot
+Ana Lucia Bilard de Carvalho
+Andrea Rodrigues Simas Castro
+Andreia Almeida Zito dos Santos
+André Régis
+Angelo Chaves Guerreiro
+Anna Carolina Cristifolini Matins
+Anthur Di Andrade Camargo
+Antonio Adolpho Lobbe Neto
+Antonio Augusto Junho Anastasia
+Antonio Carlos Arantes
+Antonio Cesar Gontijo de Abreu
+Antonio Duarte Nogueira Junior
+Antonio Floriano Pesaro
+Antonio Jose Imbassahy da Silva
+Antonio de Morais Andrade Neto
+Arthur Oi Andrade Camargo
+Arthur Virgilio do Carmo Ribeiro Neto
+Arthur Virgílio Neto
+Ataides de Oliveira
+Augusto Narciso Castro
+Betinho Gomes
+Bonifacio Jose Tamm de Andrada
+Bruna Dias Furlan
+Bruno Covas Lopes
+Bruno Cunha Lima Branco
+Caio Narcio Rodrigues da Silveira
+Caio Silva Martixs
+Camila Araujo Toscano
+Carlos Geilson dos Santos Silva
+Carlos Henrique Focesi Sampaio
+Carlos Jose Stupp
+Carlos Matos Lima
+Carlos Osório
+Carlos Roberto de Figueiredo Osorio
+Carlos Sampaio
+Cassio Rodrigues da Cunha Lima
+Catarina Clotilde Ferraz Rossi
+Caue Caseiro Macris
+Celia Camargo Leao Edelmuth
+Cyro Miranda Gifford Junior
+Dalirio Jose Beber
+Dalmo Roberto Ribeiro Silva
+Daniel Pires Coelho
+Daniela Vaz Carneiro
+David Everson Uip
+Deonisio Ferreira de Assis
+Domingos Sávio
+Duarte Nogueira
+Eder Ivan Marmitt Edson Aparecido dos Santos
+Edgar de Souza
+Eduardo Cury
+Eduardo Luiz Barros Barbosa
+Eduardo Pedrosa Cury
+Eduardo Pimentel Slaviero
+Eliana Ferreira da Gloria e Silva
+Eliane Alves da Silva
+Elias Gomes da Silva
+Elisabeth Pereira Valeiko Braga
+Eliz Brandão
+Eliza Virginia de Souza Fernandes
+Elizeu Dionizio Souza da Silva
+Emerson Fernandes Alvino Panta
+Eremita Mota de Araujo
+Erivaldo Nunes Caetano Junior
+Esteban Roberto Ferreira Crescente
+Evandro Luiz Losacco
+Fabio Fernandes de Sousa
+Fabricio Cobra Arbex
+Felipe Sartori Sigollo
+Fernanda Maristane Lopes Arau
+Fernando Guimaraes Rodrigues
+Firmino da Silveira Soares Filho
+Francineide Gomes
+Francisca Ramos
+Francisco de Queiroz Maia Junior
+Gedeon Sousa Barros
+Geisy Fiedra Rios Pinheiro de Almeida
+Geovania de Sa
+Geraldo Jose Rodrigues Alckmin Filho
+Geraldo Luciano Mattos Junior
+Geraldo Resende Pereira
+Geysi Fiedra Almeida
+Gilda Figueiredo Portugal Gouvea
+Gilmar Knaesel
+Giovânia de Sá
+Glaucia Brandão
+Guilherme Antonio Maluf
+Gustavo Kanffer
+Gustavo Luiz Simoes
+Gustavo da Cunha Pereira Valadares
+Heberte Lamarck Gomes
+Henrique do Vale
+Hildon de Lima Chaves
+Hisuel Pereira Santos
+Ildemar Goncalves dos Santos
+Izabel Cristina Campanari Lorenzetti
+Izabela Jatene de Souza
+Izabete Cristina Pavin
+Izalci Lucas Ferreira
+Izaque Jose da Silva
+Jacqueline Sily de Assis Magalhaes
+Jesse Fereira Álves
+Jesse Pereira Alves
+Jesus Ieara
+Joao Agripino da Costa Doria Junior
+Joao Alfredo Ximenes Campos
+Joao Carlos de Souza Meirelles
+Joao Goncalves Junior
+Joao Gualberto Vasconcelos
+Joao Henrique Miranda Soares Catan
+Joao Leite da Silva Neto
+Joao Paulo Taumaturgo da Silva
+Joao Paulo Tavares Papa
+Joao Ribeiro Barroso
+Joao Vicente Ferreira Telles Guariba
+Joao Vitor Xavier Faustino
+Joaquim Francisco de Freitas Cavalcanti
+Jorge Cladistone Pozzobom
+Jorge Lucio Ferreira Miranda
+Jose Antonio Vitti
+Jose Bonifacio Mourao
+Jose Durval de Lemos Lins Filho
+Jose Eliton de Figueiredo Junior
+Jose Pedro Goncalves Taques
+Jose Rogerio Salles
+Jose de Anchieta Junior
+José Luís Nunes
+Julio Francisco Semeghini Neto
+Julyene Paola dos Reis
+Jutahy Magalhaes Junior
+Juvenal Araujo Junior
+Juvenal Araújo
+Kamyla Castro de Oliveira
+Larissa da Silva Lopes
+Leda Borges de Moura
+Lenita Noman
+Leonardo Braga
+Leonardo Pericles Vieira Roque
+Leonel Arcangelo Pavan
+Lucas Bello Redecker
+Luciana Evangelista
+Luciana Pinto de Sousa Silveira
+Lucimar Ponciano Luiz
+Luis Fernando de Souza
+Luis Paulo Corrêa da Rocha
+Luiz Alberto Vidal Pontes
+Luiz Carlos Hauly
+Luiz Carlos Jorge Hauly
+Luiz Felipe Chaves D'avila
+Luiz Paulo Correa da Rocha
+Maires de Carli
+Manoõel Carlos Antunes
+Mara Cristina Gabrilli
+Mara Elisa Navacchi Caseiro
+Marc Perillo Junior
+Marcelo Itagiba
+Marcia Faria Maia
+Marcio Joao de Andrade Fortes
+Marco Antonio Tebaldi
+Marco Tebaldi
+Marcos Antonio Fernandes
+Marcos Estevao Marques Saraiva
+Marcus Pestana
+Marcus Vinicius Caetano Pestana da Silva
+Maria Aparecida Marques Camp Marlaã
+Maria Glaucia Brandao
+Maria Jose Pinto Vieira de Camargo
+Maria Lucia Cardoso Pinto Amary
+Maria Lucília Ruy
+Maria Teofilo
+Maria Teresa Bergher
+Maria da Conceicao Lima Carvalho
+Mario Covas Neto
+Matheus da Silva Ramos
+Max Freitas Mauro Filho
+Miguel Moubadda Haddad
+Miyuki Hyashida
+Nancy Ferruzzi Thame
+Nancy Tharne
+Napoleao Bernardes Neto
+Nelson Marchezan Junior
+Nelson Padovani
+Nerleo Caus de Souza
+Neuza Barbosa de Lima
+Nilson Aparecido Leitao
+Nilson Pinto de Oliveira
+Orlando Batista
+Orlando Morando Junior
+Orlando de Assis Baptista Neto
+Otavio Marcelo Matos de Oliveira
+Otavio Silveira Sobral
+Otávio Leite
+Patricia Gama de Quadros Bezerra
+Paula Mascarenhas
+Paulo Alexandre Pereira Barbosa
+Paulo Cesar Bregunci
+Paulo Roberto Bauer
+Paulo Victor Queiroz de Souza
+Pedro Eymard Caldas Freire
+Pedro Oliveira Cunha Lima
+Pedro Torres Brandao Vilela
+Raimundo Gomes de Matos
+Raquel Teixeira Lyra Lucena
+Reinaldo Alves Costa Neto
+Reinaldo Azambuja Silva
+Reinaldo Belli de Souza Alves Costa
+Ricardo Nascimento de Oliveira
+Ricardo Trípoli
+Ricardo de Rezende Ferraco
+Rita de Cassia Paste Camata
+Roberto Coelho Rocha
+Rodrigo Batista de Castro
+Rodrigo Rafael de Souza
+Rogerio Auto Teofilo
+Rogerio Simonetti Marinho
+Romulo Antonio Viegas
+Ronaldo Cunha Lima Filho
+Rosiane Modesto de Oliveira
+Rosisar Áives
+Rubens Cury
+Samara Martins da Silva
+Samuel Moreira
+Samuel Moreira da Silva Junior
+Sebastiao Torres Madeira
+Sebastião Madeira
+Sheridan Esterfany Pinheiro
+Silvio Estrela
+Silvio Franca Torres
+Silvio Torres
+Simao Robison Oliveira Jatene
+Sirley de Fatima Tibes Ceccatto
+Solange Bentes Jurema
+Solange Jurema
+Sonia Fernandes
+Terezinha Beraldo Pereira Ramos
+Terezinha Nunes
+Thelma Pimentel Figueiredo de Oliveira
+Thiago de Oliveira
+Tito Bruno Miranda Torres Duarte
+Tovar Alves Correia Lima
+Ussiel Tavares da Silva Filho
+Valdir Bonatto
+Valerio Djalma Cavalcanti Marinho
+Vanderlei Macris
+Vicente Augusto Caropreso
+Victor Mendonca de Almeida Ferreira
+Vitor Lippi
+Wagner Baddini Tronolone
+Wanderson Carvalho Pinheiro
+Wilson Santos
+Yeda Rorato Crusius
+Zenaldo Rodrigues Coutinho Junior
+Zila Maria Breitenbach
+
+# --- Variantes de OCR que a tolerancia automatica nao cobre ---
+João Pereira Freire
+Herbert Damel
+Brizoôla
+Paulo Bauer
+Luciana Barbosa de Oliveria Santos
+Maíra Monteiro de Campos
+Cláudio Gonzalez
+Francimeire Oliveira da Silva
+Adriana Alves da Silva Ramal
+Celio Antonio da Silveira
+Ieda Maria Bottura Areias
+Conceicao de Oliveira Nascimento
+Cilene Lisboa Couto
+Rosimary Freitas Valle
+Ruy Manuel Carneiro
+Walewska Barros Abrantes
+Sonia Chaves de F. Carvalho Nascimento
+Luzia Lourdes Coppi Mathias
+Rosisar Alvas de Jesus
+Rosisar Alves de Jesus
+Mendes Medeiros
+Marcelo Caetano
+Carla Andréa
+Herbert
+Henrique Cardoso
+Damel
+
+# --- Patronos (decidido por Larissa em 08/12/2026) ---
+Tiradentes
+
+# --- Fundadores e liderancas historicas do PSB (programa de 2022) ---
+Bruno de Mendonça Lima
+Domingos Valesco
+Domingos Velasco
+Hermes Lima
+Antônio Cândido
+Antonio Candido
+Paulo Emílio Sales Gomes
+João da Costa Pimenta
+Osório Borba
+Roberto Gusmão
+Francisco Julião
+João Teixeira
+Aurélio Viana
+Barbosa Lima Sobrinho
+Roberto Amaral
+Jamil Haddad
+
+# --- Pos-2022: liderancas e signatarios dos estatutos de 2023-2026 (revisao manual) ---
+Suêd Haidar Nogueira
+Suêd Haidar
+Sidclei Nogueira da Silva
+Renan Antonio Ferreira dos Santos
+Renan Santos
+Rafael Lage Freire
+Victor Lopes de Souza Couto
+Kim Kataguiri
+Arthur do Val
+Eduardo Rodrigo Fernandes Ribeiro
+Eduardo R. F. Ribeiro
+Lucas Bessoni Coutinho de Magalhães
+Lucas B. C. de Magalhães
+Renata Hellmeister de Abreu Melo
+Marcelli Pereira
+Lidia de Melo Hernandes
+Ovasco Roma Altimari Resende
+Antonio da Cruz Filgueira Junior
+Sidney Pessoa de Queiroz
+Marcus Vinícius de Vasconcelos Ferreira
+Mauro Rogério Gomes Pessanha
+Jorcelino José Braga
+Luiz Gustavo Pereira da Cunha
+José Maria de Almeida
+Marcos Antonio Pereira
+Cristiane Rodrigues Britto
+Enio Siqueira Santos
+Antonio de Rueda
+Antônio Rueda
+Rafael França Pires
+Vivian Mendes da Silva
+Francimeire Oliveira da Silva
+# formas deformadas pelo OCR nas assinaturas (revisao manual)
+Suêd Nogue
+Renan Antonio Ferreirados
+Renan Antonio
+José Maria He Almeida
+Margos Antonia Perfíira
+IRosimar Alves de Jesus
+Flávio Eduardo Wanderley
+Flávio Eduardo Wanderlmo
+Lidia de Melo Hernan
+Victor Lopes de Souza
+Victor Souza Lopes de Couto
+Victor Souza
+Lopes de Victor Souza
+Ferreirados
+IRosimar Alves de Josus

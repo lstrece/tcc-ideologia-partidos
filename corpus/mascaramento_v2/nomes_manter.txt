@@ -1,0 +1,28 @@
+# Pessoas citadas de proposito e NAO mascaradas: referencias ideologicas, teoricas,
+# historicas (anteriores ao sistema partidario atual) e estrangeiras. Elas sao parte do
+# conteudo que o modelo deve aprender. Este arquivo so e usado pelo revisar_nomes_ner.py,
+# para nao listar esses nomes como pendentes.
+Marx
+Karl Marx
+Engels
+Lênin
+Lenin
+Gramsci
+Prestes
+Coluna Prestes
+Zumbi dos Palmares
+José Bonifácio
+Felipe Camarão
+Eugène Pottier
+Pottier
+Pierre De Geyter
+Neno Vasco
+Picasso
+Aldir Blanc
+Donald Trump
+Trump
+Biden
+Boris Johnson
+Luis Arce
+Alberto Fernández
+Pedro Castillo

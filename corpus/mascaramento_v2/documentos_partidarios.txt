@@ -1,0 +1,6 @@
+# Documentos fundadores que identificam o partido. Um por linha; o trecho inteiro vira [DOCUMENTO].
+# A busca ignora acentos e maiusculas e tolera 1 erro de OCR por palavra longa.
+cartas de Lisboa e a de Mendes
+cartas de Lisboa e de Mendes
+Carta de Lisboa
+Carta de Mendes

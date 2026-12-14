@@ -1,0 +1,6 @@
+medida,spearman
+treino: rótulo x densidade de regras internas,0.3531091359740931
+treino: rótulo x densidade programática,-0.07953307999686146
+aplicação: nota do trecho x densidade de regras internas,0.269590264669287
+aplicação: nota do trecho x densidade programática,-0.056206187153832986
+aplicação: nota do trecho x ruído de OCR,-0.2184624397908403

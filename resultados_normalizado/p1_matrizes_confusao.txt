@@ -1,0 +1,144 @@
+
+TF-IDF + Ridge (linhas = especialistas, colunas = modelo)
+                  Extrema-esquerda  Esquerda  Centro-esquerda  Centro  Centro-direita  Direita  Extrema-direita
+Extrema-esquerda                 0         0                6       0               2        0                0
+Esquerda                         0         0                2       3               0        0                0
+Centro-esquerda                  0         0                1       3               2        0                0
+Centro                           0         0                1       1               1        0                0
+Centro-direita                   0         0                0       2               9        0                0
+Direita                          0         0                0       1              13        5                0
+Extrema-direita                  0         0                0       0               1        1                0
+                  precisao  revocacao    f1   n
+Extrema-esquerda      0.00       0.00  0.00   8
+Esquerda              0.00       0.00  0.00   5
+Centro-esquerda       0.10       0.17  0.12   6
+Centro                0.10       0.33  0.15   3
+Centro-direita        0.32       0.82  0.46  11
+Direita               0.83       0.26  0.40  19
+Extrema-direita       0.00       0.00  0.00   2
+
+TF-IDF + SVR (linhas = especialistas, colunas = modelo)
+                  Extrema-esquerda  Esquerda  Centro-esquerda  Centro  Centro-direita  Direita  Extrema-direita
+Extrema-esquerda                 0         0                6       0               2        0                0
+Esquerda                         0         0                2       3               0        0                0
+Centro-esquerda                  0         0                1       2               3        0                0
+Centro                           0         0                1       1               1        0                0
+Centro-direita                   0         0                0       3               8        0                0
+Direita                          0         0                0       2              12        5                0
+Extrema-direita                  0         0                0       0               1        1                0
+                  precisao  revocacao    f1   n
+Extrema-esquerda      0.00       0.00  0.00   8
+Esquerda              0.00       0.00  0.00   5
+Centro-esquerda       0.10       0.17  0.12   6
+Centro                0.09       0.33  0.14   3
+Centro-direita        0.30       0.73  0.42  11
+Direita               0.83       0.26  0.40  19
+Extrema-direita       0.00       0.00  0.00   2
+
+BERTimbau + Ridge (linhas = especialistas, colunas = modelo)
+                  Extrema-esquerda  Esquerda  Centro-esquerda  Centro  Centro-direita  Direita  Extrema-direita
+Extrema-esquerda                 0         0                8       0               0        0                0
+Esquerda                         0         2                0       3               0        0                0
+Centro-esquerda                  0         1                1       3               1        0                0
+Centro                           0         0                1       2               0        0                0
+Centro-direita                   0         0                0       2               7        1                1
+Direita                          0         0                0       2              13        4                0
+Extrema-direita                  0         0                0       0               1        1                0
+                  precisao  revocacao    f1   n
+Extrema-esquerda      0.00       0.00  0.00   8
+Esquerda              0.67       0.40  0.50   5
+Centro-esquerda       0.10       0.17  0.12   6
+Centro                0.17       0.67  0.27   3
+Centro-direita        0.32       0.64  0.42  11
+Direita               0.67       0.21  0.32  19
+Extrema-direita       0.00       0.00  0.00   2
+
+E5 + Ridge (linhas = especialistas, colunas = modelo)
+                  Extrema-esquerda  Esquerda  Centro-esquerda  Centro  Centro-direita  Direita  Extrema-direita
+Extrema-esquerda                 0         2                6       0               0        0                0
+Esquerda                         0         2                1       2               0        0                0
+Centro-esquerda                  0         0                1       3               2        0                0
+Centro                           0         0                2       0               1        0                0
+Centro-direita                   0         0                1       1               7        2                0
+Direita                          0         0                0       0              17        2                0
+Extrema-direita                  0         0                0       0               1        1                0
+                  precisao  revocacao    f1   n
+Extrema-esquerda      0.00       0.00  0.00   8
+Esquerda              0.50       0.40  0.44   5
+Centro-esquerda       0.09       0.17  0.12   6
+Centro                0.00       0.00  0.00   3
+Centro-direita        0.25       0.64  0.36  11
+Direita               0.40       0.11  0.17  19
+Extrema-direita       0.00       0.00  0.00   2
+
+Ensemble: média simples (linhas = especialistas, colunas = modelo)
+                  Extrema-esquerda  Esquerda  Centro-esquerda  Centro  Centro-direita  Direita  Extrema-direita
+Extrema-esquerda                 0         0                6       2               0        0                0
+Esquerda                         0         1                1       3               0        0                0
+Centro-esquerda                  0         0                1       4               1        0                0
+Centro                           0         0                1       2               0        0                0
+Centro-direita                   0         0                0       2               8        1                0
+Direita                          0         0                0       1              14        4                0
+Extrema-direita                  0         0                0       0               1        1                0
+                  precisao  revocacao    f1   n
+Extrema-esquerda      0.00       0.00  0.00   8
+Esquerda              1.00       0.20  0.33   5
+Centro-esquerda       0.11       0.17  0.13   6
+Centro                0.14       0.67  0.24   3
+Centro-direita        0.33       0.73  0.46  11
+Direita               0.67       0.21  0.32  19
+Extrema-direita       0.00       0.00  0.00   2
+
+Ensemble: média ponderada (linhas = especialistas, colunas = modelo)
+                  Extrema-esquerda  Esquerda  Centro-esquerda  Centro  Centro-direita  Direita  Extrema-direita
+Extrema-esquerda                 0         2                4       2               0        0                0
+Esquerda                         0         1                2       2               0        0                0
+Centro-esquerda                  0         0                1       3               2        0                0
+Centro                           0         0                1       1               1        0                0
+Centro-direita                   0         0                1       1               8        1                0
+Direita                          0         0                0       0              17        2                0
+Extrema-direita                  0         0                0       0               1        1                0
+                  precisao  revocacao    f1   n
+Extrema-esquerda      0.00       0.00  0.00   8
+Esquerda              0.33       0.20  0.25   5
+Centro-esquerda       0.11       0.17  0.13   6
+Centro                0.11       0.33  0.17   3
+Centro-direita        0.28       0.73  0.40  11
+Direita               0.50       0.11  0.17  19
+Extrema-direita       0.00       0.00  0.00   2
+
+Ensemble: stacking (linhas = especialistas, colunas = modelo)
+                  Extrema-esquerda  Esquerda  Centro-esquerda  Centro  Centro-direita  Direita  Extrema-direita
+Extrema-esquerda                 4         2                2       0               0        0                0
+Esquerda                         2         0                2       1               0        0                0
+Centro-esquerda                  1         1                1       1               2        0                0
+Centro                           0         1                1       1               0        0                0
+Centro-direita                   0         0                1       1               4        4                1
+Direita                          0         0                0       0               8        9                2
+Extrema-direita                  0         0                0       0               1        0                1
+                  precisao  revocacao    f1   n
+Extrema-esquerda      0.57       0.50  0.53   8
+Esquerda              0.00       0.00  0.00   5
+Centro-esquerda       0.14       0.17  0.15   6
+Centro                0.25       0.33  0.29   3
+Centro-direita        0.27       0.36  0.31  11
+Direita               0.69       0.47  0.56  19
+Extrema-direita       0.25       0.50  0.33   2
+
+Linha de base ingênua (linhas = especialistas, colunas = modelo)
+                  Extrema-esquerda  Esquerda  Centro-esquerda  Centro  Centro-direita  Direita  Extrema-direita
+Extrema-esquerda                 0         0                0       0               0        8                0
+Esquerda                         0         0                0       0               0        5                0
+Centro-esquerda                  0         0                0       0               0        6                0
+Centro                           0         0                0       0               0        3                0
+Centro-direita                   0         0                0       0               0       11                0
+Direita                          0         0                0       0               0       19                0
+Extrema-direita                  0         0                0       0               0        2                0
+                  precisao  revocacao    f1   n
+Extrema-esquerda      0.00        0.0  0.00   8
+Esquerda              0.00        0.0  0.00   5
+Centro-esquerda       0.00        0.0  0.00   6
+Centro                0.00        0.0  0.00   3
+Centro-direita        0.00        0.0  0.00  11
+Direita               0.35        1.0  0.52  19
+Extrema-direita       0.00        0.0  0.00   2

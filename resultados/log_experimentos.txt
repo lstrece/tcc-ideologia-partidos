@@ -1,0 +1,55 @@
+Protocolo 1: validação cruzada agrupada por partido (5 dobras fixas)
+  dobra 0: 228 trechos, pesos {'TF-IDF + Ridge': np.float64(0.0), 'TF-IDF + SVR': np.float64(0.0), 'BERTimbau + Ridge': np.float64(0.0), 'E5 + Ridge': np.float64(1.0)}
+  dobra 1: 405 trechos, pesos {'TF-IDF + Ridge': np.float64(0.0), 'TF-IDF + SVR': np.float64(0.0), 'BERTimbau + Ridge': np.float64(0.0), 'E5 + Ridge': np.float64(1.0)}
+  dobra 2: 550 trechos, pesos {'TF-IDF + Ridge': np.float64(0.0), 'TF-IDF + SVR': np.float64(0.0), 'BERTimbau + Ridge': np.float64(0.7336535415372851), 'E5 + Ridge': np.float64(0.26634645846271476)}
+  dobra 3: 501 trechos, pesos {'TF-IDF + Ridge': np.float64(0.0), 'TF-IDF + SVR': np.float64(0.0), 'BERTimbau + Ridge': np.float64(0.0), 'E5 + Ridge': np.float64(1.0)}
+  dobra 4: 350 trechos, pesos {'TF-IDF + Ridge': np.float64(0.0), 'TF-IDF + SVR': np.float64(0.0), 'BERTimbau + Ridge': np.float64(0.0), 'E5 + Ridge': np.float64(1.0)}
+                             MAE      MAE_IC95  Spearman  F1_macro
+modelo                                                            
+TF-IDF + Ridge             1.536  [1.24; 1.87]     0.717     0.163
+TF-IDF + SVR               1.571  [1.26; 1.92]     0.725     0.156
+BERTimbau + Ridge          1.404  [1.15; 1.67]     0.804     0.227
+E5 + Ridge                 1.299  [1.11; 1.51]     0.845     0.180
+Ensemble: média simples    1.368  [1.10; 1.66]     0.808     0.218
+Ensemble: média ponderada  1.379  [1.17; 1.62]     0.818     0.195
+Ensemble: stacking         1.136  [0.94; 1.35]     0.830     0.244
+Linha de base ingênua      2.401  [2.06; 2.75]       NaN     0.074
+Protocolo 2: teste temporal 2018 -> 2022
+2a_partidos_vistos 
+                              MAE  Spearman  F1_macro
+modelo                                              
+TF-IDF + Ridge             1.091     0.892     0.378
+TF-IDF + SVR               1.126     0.890     0.258
+BERTimbau + Ridge          1.126     0.909     0.171
+E5 + Ridge                 1.055     0.867     0.371
+Ensemble: média simples    1.089     0.932     0.322
+Ensemble: média ponderada  1.055     0.867     0.371
+Ensemble: stacking         0.777     0.898     0.430
+Linha de base ingênua      2.292       NaN     0.071
+2b_partidos_nao_vistos 
+                              MAE  Spearman  F1_macro
+modelo                                              
+TF-IDF + Ridge             1.547     0.857     0.167
+TF-IDF + SVR               1.587     0.849     0.167
+BERTimbau + Ridge          1.363     0.868     0.316
+E5 + Ridge                 1.308     0.842     0.376
+Ensemble: média simples    1.451     0.905     0.140
+Ensemble: média ponderada  1.308     0.842     0.376
+Ensemble: stacking         1.068     0.865     0.500
+Linha de base ingênua      2.358       NaN     0.071
+Protocolo 3: aplicação aos estatutos pós-2022
+              TF-IDF + Ridge  TF-IDF + SVR  BERTimbau + Ridge  E5 + Ridge  Ensemble: média simples  Ensemble: média ponderada  Ensemble: stacking  Linha de base ingênua  media_especialistas_2022        faixa_2022 faixa (Ensemble: stacking) faixa (Ensemble: média ponderada) faixa (Ensemble: média simples)
+MISSAO                  7.24          7.23               6.72        6.87                     7.01                       6.87                7.64                   5.41                       NaN                                      Direita                    Centro-direita                         Direita
+NOVO                    7.37          7.26               6.71        6.83                     7.04                       6.83                7.61                   5.41                      8.67   Extrema-direita                    Direita                    Centro-direita                         Direita
+PL                      8.37          8.40               7.83        7.81                     8.10                       7.81                9.21                   5.41                      8.80   Extrema-direita            Extrema-direita                           Direita                         Direita
+PMB                     7.25          7.26               6.97        7.53                     7.25                       7.53                8.60                   5.41                      7.29           Direita            Extrema-direita                           Direita                         Direita
+PODE                    6.79          6.81               6.89        6.67                     6.79                       6.67                7.27                   5.41                      7.44           Direita                    Direita                    Centro-direita                  Centro-direita
+PP                      7.97          8.05               7.02        6.88                     7.48                       6.88                7.80                   5.41                      8.15           Direita                    Direita                    Centro-direita                         Direita
+PRD                     6.12          6.16               5.95        5.72                     5.99                       5.72                5.78                   5.41                       NaN                               Centro-direita                    Centro-direita                  Centro-direita
+PSDB                    6.89          6.84               6.93        6.57                     6.81                       6.57                7.15                   5.41                      6.76    Centro-direita                    Direita                    Centro-direita                  Centro-direita
+PSD                     6.94          6.98               6.39        6.82                     6.78                       6.82                7.51                   5.41                      6.94    Centro-direita                    Direita                    Centro-direita                  Centro-direita
+PSTU                    1.63          1.53               2.45        2.21                     1.95                       2.21                0.00                   5.41                      0.51  Extrema-esquerda           Extrema-esquerda                          Esquerda                        Esquerda
+REPUBLICANOS            7.97          7.99               7.95        7.68                     7.90                       7.68                8.96                   5.41                      8.33           Direita            Extrema-direita                           Direita                         Direita
+UNIAO                   7.91          7.50               6.83        7.13                     7.34                       7.13                8.15                   5.41                      8.48           Direita                    Direita                           Direita                         Direita
+UP                      2.68          3.16               3.23        3.15                     3.05                       3.15                1.43                   5.41                      1.63          Esquerda           Extrema-esquerda                   Centro-esquerda                 Centro-esquerda
+fim

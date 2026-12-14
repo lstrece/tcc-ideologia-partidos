@@ -1,0 +1,2 @@
+hp TF-IDF + Ridge,hp TF-IDF + SVR,hp BERTimbau + Ridge,hp E5 + Ridge,peso TF-IDF + Ridge,peso TF-IDF + SVR,peso BERTimbau + Ridge,peso E5 + Ridge,stack TF-IDF + Ridge,stack TF-IDF + SVR,stack BERTimbau + Ridge,stack E5 + Ridge,stack_intercepto
+0.3,1,100,100,0.0,0.0,0.0,1.0,0.407,0.0,0.0,1.302,-4.095

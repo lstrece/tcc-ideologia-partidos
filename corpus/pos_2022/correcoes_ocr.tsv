@@ -1,0 +1,5 @@
+# regex<TAB>marcador: sobras deformadas pelo OCR achadas na revisao manual dos textos pos-2022
+Progressistaos	[PARTIDO]
+PSDB-C\b	[PARTIDO]
+UNIZ SIL	[PARTIDO]
+LIDIA DE ME\.LO HERNAN\w*	[PESSOA]

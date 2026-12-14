@@ -1,0 +1,58 @@
+# Fundações, institutos, escolas e editoras partidárias. Um nome por linha.
+# O nome inteiro (incluindo "Fundação", "Instituto"...) vira [FUNDACAO].
+# A busca ignora acentos e maiúsculas e tolera 1 caractere errado de OCR por palavra longa.
+# Linhas que começam com "=" são siglas, buscadas exatamente como escritas (maiúsculas).
+Fundação Ulysses Guimarães
+Fundação Pedroso Horta
+Instituto Teotônio Vilela de Estudos Políticos, Econômicos e Sociais
+Instituto Teotônio Vilela de Estudos Políticos
+Instituto Teotônio Vilela de estudos pesquisas e formação política
+Instituto Teotônio Vilela
+Fundação Perseu Abramo
+Fundação Maurício Grabois
+Escola Nacional João Amazonas
+Editora Anita Garibaldi
+Fundação Dinarco Reis de Pesquisas e Estudos Políticos
+Fundação Dinarco Reis
+Fundação Primeiro de Maio
+Fundação Milton Campos
+Instituto de Estudos e Formação Política Presidente Jânio Quadros
+Instituto Presidente Jânio Quadros
+Fundação Democrata Cristã de Estudos Sociais
+Fundação Democrata Cristã
+Fundação Astrojildo Pereira
+Instituto de Estudos Políticos Juscelino Kubitschek
+Fundação Juscelino Kubitschek
+Fundação João Mangabeira
+Fundação Trabalhista Nacional
+Fundação Maria da Conceição Sampaio Tourinho
+Fundação Maria Conceição Sampaio Tourinho
+Fundação Barão e Visconde de Mauá
+Fundação Barão Visconde de Mauá
+Fundação Lauro Campos e Marielle Franco
+Fundação Lauro Campos
+Fundação José Luiz e Rosa Sundermann
+Fundação Instituto Álvaro Valle
+Instituto Álvaro Valle
+Fundação Leonel Brizola - Alberto Pasqualini
+Fundação Leonel Brizola-Alberto Pasqualini
+Fundação Leonel Brizola Alberto Pasqualini
+Fundação Verde Herbert Daniel
+Instituto Manoel Lisboa
+Universidade Nacional de Formação Política Presidente Itamar Franco
+Fundação Republicana Brasileira
+Fundação Liberdade e Cidadania
+Instituto Indigo
+Fundação Indigo
+=FLBAP
+=FVHD
+=FJK
+=IEPJK
+=FAP
+=FMG
+=FDR
+=ITV
+Fundação Verde Herbert Damel
+Instituto Teotônio ile1a
+Instituto Teotômo Vilela de Estudos Políticos, Econômicos e Sociais
+Instituto Teotômo Vilela
